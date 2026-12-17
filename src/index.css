@@ -1,0 +1,290 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Geist Variable', sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-8: var(--chart-8);
+    --color-chart-7: var(--chart-7);
+    --color-chart-6: var(--chart-6);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+/* Graph Craft chart palette (validated: lightness band, chroma, CVD separation) */
+:root{--chart-1:#e0590b;--chart-2:#1f6fb5;--chart-3:#2f8f6b;--chart-4:#8a6bb8;--chart-5:#b8860b;--chart-6:#c2417a;--chart-7:#0a8fb8;--chart-8:#9a5b2b}
+.dark{--chart-1:#f2733a;--chart-2:#3fa0e0;--chart-3:#38b383;--chart-4:#a58ae0;--chart-5:#cc9d2a;--chart-6:#e2679b;--chart-7:#33b8e0;--chart-8:#c78452}
+/* grid: handles only while editing */
+.dash-view .react-resizable-handle{display:none}
+.dash-edit .react-grid-item>.react-resizable-handle{opacity:0;transition:opacity .15s}
+.dash-edit .react-grid-item:hover>.react-resizable-handle{opacity:1}
+.react-grid-item.react-grid-placeholder{background:var(--primary);opacity:.12;border-radius:var(--radius-lg)}
+.react-grid-item{transition:transform .22s cubic-bezier(.16,1,.3,1),width .22s,height .22s}
+.react-grid-item.react-draggable-dragging,.react-grid-item.resizing{transition:none;z-index:20}
+.react-grid-item.react-draggable-dragging>*{box-shadow:0 18px 40px -8px #0005}
+body{font-variant-numeric:tabular-nums}
+
+/* polish: browser surfaces themed from the palette */
+html,body{overflow-x:clip}
+::selection{background:color-mix(in oklch,var(--chart-1) 28%,transparent)}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in oklch,var(--muted-foreground) 45%,transparent) transparent}
+.widget-card:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.react-grid-item.react-draggable-dragging>*{box-shadow:0 18px 40px -8px #0005}
+@media (prefers-reduced-motion:reduce){
+  .react-grid-item,.dash-edit .react-grid-item>.react-resizable-handle{transition:none}
+}
+[data-slot=scroll-area-viewport]:focus-visible,[data-radix-scroll-area-viewport]:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+
+/* ---- chart looks: one switch restyles every chart in a card ---- */
+[data-look="bold"] .recharts-line-curve, [data-look="bold"] .recharts-area-curve, [data-look="bold"] .recharts-radar-polygon { stroke-width: 3.5px; }
+[data-look="bold"] .recharts-rectangle, [data-look="bold"] .recharts-bar-rectangle path { rx: 7px; }
+[data-look="bold"] .recharts-cartesian-grid { display: none; }
+[data-look="bold"] .recharts-pie-sector path, [data-look="bold"] .recharts-sector { stroke-width: 0; }
+[data-look="soft"] .recharts-line-curve, [data-look="soft"] .recharts-area-curve { stroke-width: 1.5px; }
+[data-look="soft"] .recharts-area-area { fill-opacity: 0.55; }
+[data-look="soft"] .recharts-rectangle { rx: 999px; }
+[data-look="soft"] .recharts-cartesian-grid line { stroke-dasharray: 2 5; opacity: 0.7; }
+[data-look="minimal"] .recharts-cartesian-grid, [data-look="minimal"] .recharts-yAxis { display: none; }
+[data-look="minimal"] .recharts-xAxis line, [data-look="minimal"] .recharts-xAxis .recharts-cartesian-axis-line { display: none; }
+[data-look="outline"] .recharts-area-area, [data-look="outline"] .recharts-rectangle { fill-opacity: 0.14; stroke: currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  .recharts-line-curve, .recharts-area-curve, .recharts-rectangle { transition: stroke-width .25s cubic-bezier(.16,1,.3,1), fill-opacity .25s cubic-bezier(.16,1,.3,1); }
+}
+
+/* generic looks: work on every chart type, hand-built or not (never touch stroke widths that carry data) */
+[data-look="mono"] { filter: grayscale(1) contrast(1.05); }
+[data-look="vivid"] { filter: saturate(1.5) contrast(1.04); }
+[data-look="soft"] { --radius: 1.25rem; }
+[data-look="bold"] { --radius: 0.45rem; }
+[data-look="minimal"], [data-look="outline"] { --radius: 0.2rem; }
+[data-look="bold"] svg line[stroke*="--border"], [data-look="minimal"] svg line[stroke*="--border"] { display: none; }
+[data-look="soft"] svg line[stroke*="--border"] { stroke-dasharray: 2 5; }
+[data-look="soft"] svg rect:not([width="100%"]):not([fill="transparent"]) { rx: 6px; }
+[data-look="bold"] svg rect:not([width="100%"]):not([fill="transparent"]) { rx: 5px; }
+[data-look="outline"] svg rect:not([fill="transparent"]):not([width="100%"]) { fill-opacity: 0.2; stroke: var(--foreground); stroke-width: 1px; }
+
+/* card chrome per look: visible on every chart type, safe for data */
+.widget-card[data-chrome="bold"] { outline: 2px solid var(--foreground); outline-offset: -2px; filter: drop-shadow(4px 4px 0 color-mix(in oklab, var(--foreground) 25%, transparent)); }
+.widget-card[data-chrome="soft"] { border-radius: 1.5rem; background: color-mix(in oklab, var(--card) 90%, var(--chart-2)); }
+.widget-card[data-chrome="minimal"]:not(.ring-primary) { background: transparent; --tw-ring-color: transparent; }
+.widget-card[data-chrome="minimal"].ring-primary { background: transparent; }
+.widget-card[data-chrome="outline"] { background: transparent; outline: 1.5px dashed color-mix(in oklab, var(--foreground) 50%, transparent); outline-offset: -1.5px; }
+.widget-card[data-chrome="vivid"] { background: linear-gradient(160deg, color-mix(in oklab, var(--card) 84%, var(--chart-1)), var(--card)); }
+.widget-card[data-chrome="mono"] { background: color-mix(in oklab, var(--card) 94%, var(--foreground)); }
+
+/* Finish reaches charts that are not built from Recharts shapes: html bars and cells, custom svg */
+/* html marks = elements that carry their own inline colour or width */
+[data-look="soft"] :is([style*="background"], [style*="width:"])[class*="rounded"]:not(button, input) { border-radius: 999px; }
+[data-look="minimal"] :is([style*="background"], [style*="width:"])[class*="rounded"]:not(button, input) { border-radius: 0; }
+[data-look="bold"] :is([style*="background"], [style*="width:"])[class*="rounded"]:not(button, input) { border-radius: 2px; }
+[data-look="bold"] :is(td, th, [class*="font-medium"], [class*="tabular"]) { font-weight: 650; }
+[data-look="bold"] :is(tr, td, th)[class*="border"] { border-color: color-mix(in oklab, var(--foreground) 30%, transparent); }
+[data-look="minimal"] :is(tr, td, th, thead)[class*="border"], [data-look="minimal"] table * { border-color: transparent; }
+[data-look="soft"] :is(tr, td, th)[class*="border"] { border-style: dotted; }
+[data-look="outline"] :is([style*="background"]):empty { position: relative; }
+[data-look="outline"] :is([style*="background"]):empty::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--card); opacity: 0.8; box-shadow: inset 0 0 0 1.5px var(--foreground); pointer-events: none; }
+[data-look="outline"] :is([style*="background"]):not(:empty) { box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--foreground) 70%, transparent); }
+/* custom svg */
+[data-look="bold"] svg :is(polyline, line:not([stroke*="--border"]), path[fill="none"]) { stroke-width: 3px; }
+[data-look="soft"] svg :is(polyline, path[fill="none"]) { stroke-width: 1.5px; }
+[data-look="soft"] svg :is(circle, path:not([fill="none"])) { fill-opacity: 0.72; }
+[data-look="outline"] svg :is(circle, path:not([fill="none"]):not([fill="transparent"]), polygon) { fill-opacity: 0.2; stroke: var(--foreground); stroke-width: 1px; }
+[data-look="minimal"] svg :is(circle, path:not([fill="none"])) { fill-opacity: 0.9; }
+[data-look="minimal"] svg line[stroke*="muted"], [data-look="minimal"] svg path[stroke*="--border"] { display: none; }
+
+[data-look="bold"] .wc-word { font-weight: 800; }
+[data-look="soft"] .wc-word { font-weight: 500; opacity: 0.85; }
+[data-look="minimal"] .wc-word { font-weight: 400; }
+[data-look="outline"] .wc-word { font-weight: 300; -webkit-text-stroke: 0.6px currentColor; }
+[data-look="bold"] svg:not(.recharts-surface) :is(circle, path:not([fill="none"]), polygon) { stroke: color-mix(in oklab, var(--foreground) 45%, transparent); stroke-width: 1.5px; }
+
+/* ---- finishes added 2026-12-13: hairline, dashed, square, night, tint ---- */
+[data-look="hairline"] .recharts-line-curve, [data-look="hairline"] .recharts-area-curve { stroke-width: 1.25px; }
+[data-look="hairline"] .recharts-area-area { fill-opacity: 0.12; }
+[data-look="hairline"] .recharts-cartesian-grid line { stroke-dasharray: 1 3; opacity: 0.5; }
+[data-look="hairline"] svg :is(polyline, path[fill="none"]) { stroke-width: 1.25px; }
+[data-look="hairline"] :is(td, th)[class*="border"] { border-color: color-mix(in oklab, var(--border) 65%, transparent); }
+
+[data-look="dashed"] .recharts-line-curve, [data-look="dashed"] .recharts-area-curve { stroke-dasharray: 6 4; }
+[data-look="dashed"] .recharts-area-area { fill-opacity: 0.12; }
+[data-look="dashed"] .recharts-rectangle { fill-opacity: 0.22; stroke: var(--foreground); stroke-dasharray: 4 3; stroke-width: 1px; }
+[data-look="dashed"] .recharts-pie-sector path, [data-look="dashed"] .recharts-sector { fill-opacity: 0.24; stroke: var(--foreground); stroke-dasharray: 3 3; stroke-width: 1px; }
+[data-look="dashed"] svg :is(polyline, path[fill="none"]) { stroke-dasharray: 6 4; }
+
+[data-look="square"] { --radius: 0; }
+[data-look="square"] svg rect:not([width="100%"]):not([fill="transparent"]) { rx: 0; }
+[data-look="square"] :is([style*="background"])[class*="rounded"]:not(button, input) { border-radius: 0; }
+[data-look="square"] :is(td, th)[class*="border"] { border-color: color-mix(in oklab, var(--foreground) 22%, transparent); }
+
+[data-look="dark"] { filter: saturate(1.05) brightness(1.1); }
+
+/* shadow: a soft lift under the marks only, never under titles or axes */
+[data-look="shadow"] :is(.recharts-bar, .recharts-pie, .recharts-line, .recharts-area) { filter: drop-shadow(0 3px 5px color-mix(in oklab, var(--foreground) 30%, transparent)); }
+[data-look="shadow"] :is([style*="background"])[class*="rounded"]:not(button, input) { box-shadow: 0 5px 12px -3px color-mix(in oklab, var(--foreground) 35%, transparent); }
+[data-look="shadow"] svg:not(.recharts-surface) :is(circle, path:not([fill="none"]), polygon) { filter: drop-shadow(0 2px 3px color-mix(in oklab, var(--foreground) 25%, transparent)); }
+
+/* hatch and dot grid reach every chart: a shape carries the palette token as its fill, so one rule per colour covers Recharts and hand-built svg alike */
+[data-look="hatch"] [fill="var(--chart-1)"] { fill: url(#lk-hatch-1); }
+[data-look="hatch"] [fill="var(--chart-2)"] { fill: url(#lk-hatch-2); }
+[data-look="hatch"] [fill="var(--chart-3)"] { fill: url(#lk-hatch-3); }
+[data-look="hatch"] [fill="var(--chart-4)"] { fill: url(#lk-hatch-4); }
+[data-look="hatch"] [fill="var(--chart-5)"] { fill: url(#lk-hatch-5); }
+[data-look="hatch"] [fill="var(--chart-6)"] { fill: url(#lk-hatch-6); }
+[data-look="hatch"] [fill="var(--chart-7)"] { fill: url(#lk-hatch-7); }
+[data-look="hatch"] [fill="var(--chart-8)"] { fill: url(#lk-hatch-8); }
+[data-look="dotfill"] [fill="var(--chart-1)"] { fill: url(#lk-dot-1); }
+[data-look="dotfill"] [fill="var(--chart-2)"] { fill: url(#lk-dot-2); }
+[data-look="dotfill"] [fill="var(--chart-3)"] { fill: url(#lk-dot-3); }
+[data-look="dotfill"] [fill="var(--chart-4)"] { fill: url(#lk-dot-4); }
+[data-look="dotfill"] [fill="var(--chart-5)"] { fill: url(#lk-dot-5); }
+[data-look="dotfill"] [fill="var(--chart-6)"] { fill: url(#lk-dot-6); }
+[data-look="dotfill"] [fill="var(--chart-7)"] { fill: url(#lk-dot-7); }
+[data-look="dotfill"] [fill="var(--chart-8)"] { fill: url(#lk-dot-8); }
+[data-look="hatch"] :is([style*="background"], [style*="width:"])[class*="rounded"]:not(button, input) { background-image: repeating-linear-gradient(45deg, transparent 0 3px, var(--card) 3px 5px); }
+[data-look="dotfill"] :is([style*="background"], [style*="width:"])[class*="rounded"]:not(button, input) { background-image: radial-gradient(circle, var(--card) 1.3px, transparent 1.5px); background-size: 8px 8px; }
+
+/* two fills taken from Tremor's area chart options: no fill at all, or one flat 30% wash */
+[data-look="lineonly"] .recharts-area-area, [data-look="lineonly"] svg [fill^="url(#g"] { fill: transparent; }
+[data-look="lineonly"] .recharts-cartesian-grid line { opacity: 0.55; }
+[data-look="flatfill"] .recharts-area-area { fill-opacity: 0.32; }
+[data-look="flatfill"] .recharts-line-curve, [data-look="flatfill"] .recharts-area-curve { stroke-width: 2px; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Chartory (usechartory.com): one orange focus, a 24% area wash, a quiet dashed grid */
+[data-look="chartory"] .recharts-area-area { fill-opacity: 0.24; }
+[data-look="chartory"] .recharts-line-curve, [data-look="chartory"] .recharts-area-curve { stroke-width: 2px; stroke-linecap: round; }
+[data-look="chartory"] .recharts-cartesian-grid line { stroke-dasharray: 1 4; opacity: 0.5; }
+[data-look="chartory"] .recharts-rectangle { rx: 3px; }
+
+.widget-card[data-chrome="square"] { border-radius: 0; }
+.widget-card[data-chrome="tint"] { border-radius: 1rem; background: color-mix(in oklab, var(--card) 82%, var(--chart-2)); }
+.widget-card[data-chrome="dark"] { --card: oklch(0.2 0.008 265); --background: oklch(0.16 0.008 265); --foreground: oklch(0.97 0.002 265); --muted-foreground: oklch(0.76 0.01 265); --border: oklch(0.34 0.01 265); --muted: oklch(0.27 0.01 265); background: var(--card); color: var(--foreground); border-color: var(--border); }
+
+.dash-heading { font-family: var(--dash-head, inherit); font-weight: var(--dash-hw, 600); letter-spacing: var(--dash-ht, -0.01em); line-height: var(--dash-hl, 1.3); }
+
+.dash-heading { font-variant-numeric: lining-nums; }
+
+/* Recharts 3 renamed the tick class, so shadcn's muted colour never reached the axis text (it stayed a faint #666) */
+.recharts-cartesian-axis-tick-value, .recharts-polar-angle-axis-tick-value { fill: var(--muted-foreground); }
+
+/* A label that runs a few pixels past its drawing shows in the card padding instead of being cut off; the card still clips */
+.react-grid-item svg:not(.lucide):not(.overflow-hidden) { overflow: visible; }
