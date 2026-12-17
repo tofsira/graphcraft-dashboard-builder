@@ -195,7 +195,10 @@ export function App() {
   const [sel, setSel] = useState<string | null>(null)
   const [edit, setEdit] = useState(true)
   const [dark, setDark] = useState(() => typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches)
-  const [startOpen, setStartOpen] = useState(() => { try { return localStorage.getItem("gc-started") !== "1" } catch { return true } })
+  const [startOpen, setStartOpen] = useState(() => {
+    if (new URLSearchParams(window.location.search).get("demo") === "1") return false
+    try { return localStorage.getItem("gc-started") !== "1" } catch { return true }
+  })
   const [copiesOpen, setCopiesOpen] = useState(false)
   const [addOpen, setAddOpen] = useState(false)
   const [fly, setFly] = useState<"data" | "add" | "out" | "style" | null>(null)

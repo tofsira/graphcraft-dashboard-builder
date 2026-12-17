@@ -27,3 +27,4 @@ dist-ssr
 .claude/
 .hallmark/
 try-files/
+.playwright-cli/

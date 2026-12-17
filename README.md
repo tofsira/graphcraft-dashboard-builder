@@ -1,34 +1,47 @@
 # Graph Craft Dashboard Builder
 
-Build dashboards in the browser with React, shadcn/ui, and Recharts. Start with a sample dashboard or bring your own data, then arrange charts and other widgets on a grid.
+Turn a CSV or spreadsheet into an interactive dashboard in your browser. Start with an example or bring your own data, then arrange and resize charts, metrics, and tables on a grid.
 
-## Main libraries
+**[Try the live demo](https://tofsira.github.io/graphcraft-dashboard-builder/?demo=1)** · [Run locally](#run-locally) · [Contribute](CONTRIBUTING.md)
 
-- [React](https://react.dev/) for the application UI.
-- [shadcn/ui](https://ui.shadcn.com/) for UI components.
-- [Recharts](https://recharts.org/) for charts.
-- [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout) for arranging and resizing dashboard widgets.
+![Dashboard editor showing a product growth dashboard with KPI cards, charts, and a data table](docs/dashboard-preview.png)
+
+## Try it
+
+1. Open the demo to load the product growth dashboard.
+2. Click a widget to edit it, or drag and resize widgets in Edit mode.
+3. Open **Data** to import CSV or Excel data, then use **Export** to save the result.
+
+The demo uses sample data. Imported data is processed in the browser.
 
 ## Run locally
 
-Use Node.js 22.12 or newer in a supported release line.
+Use Node.js 24, the version used in CI.
 
 ```sh
+git clone https://github.com/tofsira/graphcraft-dashboard-builder.git
+cd graphcraft-dashboard-builder
 npm ci
 npm run dev
 ```
 
 Open the local URL printed by Vite. To use a specific port, run `npm run dev -- --port <port>` with an available port number.
 
-Run `npm run build` to type-check the app and create a production build in `dist/`.
+Run `npm run build` to build the static site into `dist/`. Run `node scripts/check-data.ts` to check data import and parsing.
 
-## Source layout
+## Reuse the builder
 
-- `src/dash/` contains the dashboard editor, templates, widgets, and data handling.
-- `src/components/` contains chart examples and UI components.
+Use this repository as a starting point for your own dashboard. The editor entry point is [src/App.tsx](src/App.tsx). To reuse it in an existing project, also bring over the modules under [src/dash](src/dash), the UI primitives under [src/components/ui](src/components/ui), the shared utility under [src/lib](src/lib), and the styles in [src/index.css](src/index.css). Use the dependencies in [package.json](package.json) and configure the `@/` alias to point to `src/`.
 
-See [data handling](DATA-HANDLING.md) and [chart coverage](CHART-COVERAGE.md) for more details.
+## Main libraries
+
+| Library | What it does |
+| --- | --- |
+| [React](https://react.dev/) | Application UI |
+| [shadcn/ui](https://ui.shadcn.com/) | UI components |
+| [Recharts](https://recharts.org/) | Charts |
+| [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout) | Draggable and resizable widgets |
 
 ## License
 
-The project uses the [MIT License](LICENSE). UI components and chart examples include code from [shadcn/ui](https://github.com/shadcn-ui/ui), also under MIT. Installed dependencies retain their own licenses.
+[MIT](LICENSE). UI components and chart examples include code from [shadcn/ui](https://github.com/shadcn-ui/ui), also under MIT. Installed dependencies retain their own licenses.
