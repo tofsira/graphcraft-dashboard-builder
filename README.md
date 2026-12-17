@@ -1,6 +1,13 @@
-# Dashboard Builder
+# Graph Craft Dashboard Builder
 
 Build dashboards in the browser with React, shadcn/ui, and Recharts. Start with a sample dashboard or bring your own data, then arrange charts and other widgets on a grid.
+
+## Main libraries
+
+- [React](https://react.dev/) for the application UI.
+- [shadcn/ui](https://ui.shadcn.com/) for UI components.
+- [Recharts](https://recharts.org/) for charts.
+- [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout) for arranging and resizing dashboard widgets.
 
 ## Run locally
 
