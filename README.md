@@ -2,9 +2,13 @@
 
 Turn a CSV or spreadsheet into an interactive dashboard in your browser. Start with an example or bring your own data, then arrange and resize charts, metrics, and tables on a grid.
 
-**[Try the live demo](https://tofsira.github.io/graphcraft-dashboard-builder/?demo=1)** · [Run locally](#run-locally) · [Contribute](CONTRIBUTING.md)
+**[Try the live demo](https://tofsira.github.io/graphcraft-dashboard-builder/?demo=1)** · [Explore chart types](https://www.graphcraft.app/) · [Run locally](#run-locally) · [Contribute](CONTRIBUTING.md)
 
 ![Dashboard editor showing a product growth dashboard with KPI cards, charts, and a data table](docs/dashboard-preview.png)
+
+## Find the right chart with Graph Craft
+
+Deciding how to show a trend, compare groups, or explain how parts make up a whole? [Graph Craft](https://www.graphcraft.app/) is a chart reference with visual examples and practical guidance on when to use each chart type. Browse the guide in [English](https://www.graphcraft.app/) or [Thai](https://www.graphcraft.app/th/), then try your choice in the dashboard builder.
 
 ## Try it
 
