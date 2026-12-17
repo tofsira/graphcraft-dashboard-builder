@@ -15,10 +15,10 @@ Use Node.js 22.12 or newer in a supported release line.
 
 ```sh
 npm ci
-npm run dev -- --port 5203 --strictPort
+npm run dev
 ```
 
-Open [localhost:5203](http://localhost:5203).
+Open the local URL printed by Vite. To use a specific port, run `npm run dev -- --port <port>` with an available port number.
 
 Run `npm run build` to type-check the app and create a production build in `dist/`.
 
